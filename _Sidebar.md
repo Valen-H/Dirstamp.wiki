@@ -1,2 +1,2 @@
 **Third-Party Modules used:**
-typescript / chalk / klaw
+typescript / chalk / klaw / strip-ansi
